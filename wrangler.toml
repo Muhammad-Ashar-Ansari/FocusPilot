@@ -1,0 +1,12 @@
+name = "focuspilot"
+main = "dist/server/index.js"
+compatibility_date = "2026-12-19"
+
+[build]
+command = "npm run build"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "focuspilot-quota"
+database_id = "a0af8be9-79b7-4ebb-8cca-958488acc78e"
+migrations_dir = "drizzle"
