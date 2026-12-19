@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS ai_quota (
+  bucket TEXT PRIMARY KEY NOT NULL,
+  request_count INTEGER NOT NULL DEFAULT 0,
+  expires_at INTEGER NOT NULL
+);
